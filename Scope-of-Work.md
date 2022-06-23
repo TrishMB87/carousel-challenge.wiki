@@ -6,7 +6,7 @@ This is a website that has two pages with five images on each. These images will
 ***
 
 ## **Page Features**
-* Navbar
-* Header
+* Title
 * Jumbotron
 * Carousel - 5 images
+* Link to other page
